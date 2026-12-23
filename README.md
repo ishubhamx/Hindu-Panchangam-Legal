@@ -1,415 +1,215 @@
-# Panchangam JS
+<div align="center">
 
-A professional, rigorously tested TypeScript/JavaScript library for calculating Indian Panchangam (Hindu Calendar) elements. Built on high-precision Swiss Ephemeris calculations (`astronomy-engine`) and validated against Drik Panchang data.
+# Panchangam JS & Hindu Calendar
 
-[![npm version](https://img.shields.io/npm/v/@ishubhamx/panchangam-js)](https://www.npmjs.com/package/@ishubhamx/panchangam-js)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+**Offline-first Hindu Calendar & Vedic Astrology library (`@ishubhamx/panchangam-js`) for JavaScript, TypeScript, Node.js, Browsers & React Native.**
 
-🌐 **Live Demo**: [hindu-panchang-c1a81.web.app](https://hindu-panchang-c1a81.web.app)
-🤖 **Google Play (Closed Testing)**: [Download on Play Store](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)
+Compute **Panchang 2026 / 2027**, **Muhurat**, **Festivals**, **Janam Kundli (birth chart calculator)**, **Vimshottari Dasha**, and **Kundli Milan (horoscope matching)** offline — validated against Swiss Ephemeris and Drik Panchang.
 
-## 📦 Packages
+[![npm version](https://img.shields.io/npm/v/@ishubhamx/panchangam-js?color=cb3837&logo=npm)](https://www.npmjs.com/package/@ishubhamx/panchangam-js)
+[![npm downloads](https://img.shields.io/npm/dm/@ishubhamx/panchangam-js?color=blue)](https://www.npmjs.com/package/@ishubhamx/panchangam-js)
+[![License: MIT](https://img.shields.io/badge/Core%20Library-MIT-yellow.svg)](https://www.npmjs.com/package/@ishubhamx/panchangam-js)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Hindu%20Calendar%202027-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)
 
-This is a monorepo containing:
+[npm Package](https://www.npmjs.com/package/@ishubhamx/panchangam-js) · [Android App](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar) · [Live Web Demo](https://hindu-panchang-c1a81.web.app) · [Privacy Policy](./privacy-policy.md) · [Terms of Service](./terms-of-service.md) · [Third-Party Licenses](./licenses.md)
 
-| Package | Description | Ecosystem |
-|---------|-------------|-----|
-| [@ishubhamx/panchangam-js](./packages/core) | Core calculation library (TypeScript) | [![npm](https://img.shields.io/npm/v/@ishubhamx/panchangam-js)](https://www.npmjs.com/package/@ishubhamx/panchangam-js) |
-| [panchangam-cpp](./packages/panchangam-cpp) | Core calculation engine (C/C++) | Native CLI / Binaries |
-| [@panchangam/web](./packages/web) | Modern React web application | Private |
+</div>
 
-## 📸 Screenshots
-
-<p align="center">
-  <img src="screenshots/dashboard.png" alt="Dashboard" width="800"/>
-  <br/>
-  <em>Comprehensive Panchang Dashboard</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/ai_summary_new.png" alt="AI Summary" width="45%"/>
-  <img src="screenshots/ai_chatbot.png" alt="Jyotish AI Chat" width="45%"/>
-  <br/>
-  <em>Left: AI Daily Insights • Right: Interactive Chatbot</em>
-</p>
+---
 
 ## 📱 Mobile Experience
 
-The mobile application provides a premium, native experience with advanced astrological tools.
+**[Hindu Calendar 2027 - Panchang](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)** brings offline Panchang, festivals, Muhurat finder, Janam Kundli, and Kundli Milan to Android in **English and Hindi**.
 
-| Daily Panchang | Solar & Muhurtas | Monthly Calendar | Festivals List |
-|:---:|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073419.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073442.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073455.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073465.png" width="180"/> |
-| **Muhurat Finder** | **Birth Chart** | **Planetary Status** | **Saved Profiles** |
-| <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073480.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073537.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073546.png" width="180"/> | <img src="https://raw.githubusercontent.com/ishubhamx/Hindu-Panchangam-Legal/main/images/Screenshot_1773073580.png" width="180"/> |
+<p align="center">
+  <img src="https://play-lh.googleusercontent.com/pF1njXjSLpTY0B_7f7Wt1phbprWJintqV9nEBbvSZkrZGVqRc_P8WRhfSocaG5HroEsmA8rGYShpgPLka7RE=w1052-h592-rw" width="23%" alt="Daily Panchang" />
+  <img src="https://play-lh.googleusercontent.com/wmxkZxDAvVg1WYAE4FSInVqlKUFdA56EYcVi68tmkPQ-M6AYJEqhZNZAlpMGlt3YnjzIvshFHcIUB8IyG-6Tkw=w1052-h592-rw" width="23%" alt="Shubh Muhurat" />
+  <img src="https://play-lh.googleusercontent.com/8zGxFT_ju6EgEfoizZD89bAi1fWWiXaLNUFibyr6xLNXeeXYwrFliXjlPusNZWxLk_1Py6BGIGNr2Orj7uo5JQ=w1052-h592-rw" width="23%" alt="Janam Kundli" />
+  <img src="https://play-lh.googleusercontent.com/12xXMhknrUGp3C83I14u_l-vfwB09Z_YdRYMOXoUyI17zO_50OpPL9i1hiQyFvBpqaIlp20kLoLMtfllIOjvig=w1052-h592-rw" width="23%" alt="Kundli Milan" />
+</p>
 
-## 🏗️ Dual Architecture (TypeScript & C++)
+<p align="center">
+  <em>Daily Panchang · Shubh Muhurat · Janam Kundli · Kundli Milan</em>
+</p>
 
-Hindu-Panchangam features two 100% functionally equivalent engines built for different deployment needs. Both share identical algorithmic implementations based on the *Brihat Parashara Hora Shastra* and output identical floating-point precision metrics.
+---
 
-### 1. TypeScript Engine (`@ishubhamx/panchangam-js`)
-- **Use Case**: Web applications, Node.js REST APIs, React Native mobile apps.
-- **Features**: Highly structured typings, isomorphic deployment, zero native bindings.
+## 📦 Products & Architecture
 
-### 2. C/C++ Engine (`panchangam-cpp`)
-- **Use Case**: Embedded systems, high-performance backends, microservices, native mobile (via JNI/FFI).
-- **Features**: Near-instant C-level performance, low memory footprint, binary CLI tools (`panchangam_json_cli`, `export_kundli_cli`).
+This repository hosts the public-facing documentation, store assets, and legal policies for the **Hindu Panchangam** ecosystem:
 
-## Features
+| Product | Description | Availability | License |
+|---|---|---|---|
+| [`@ishubhamx/panchangam-js`](https://www.npmjs.com/package/@ishubhamx/panchangam-js) | Core TypeScript/JavaScript engine (Node.js, Browsers, React Native) | Free on npm | MIT |
+| **Jyotish** | English & Hindi natural-language readings for charts, forecasts & matches | Optional paid add-on | Commercial |
+| **Panchangam C++** | High-performance native C/C++ engine & mobile bridges (JNI / FFI) | Optional native library | Commercial |
+| **[Hindu Calendar 2027](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)** | Offline-first Android application (`com.ishubhamx.hinducalendar`) | Google Play | App Terms |
+| **[Web Demo](https://hindu-panchang-c1a81.web.app)** | Interactive React web application | Live online | — |
+
+> For commercial licensing inquiries (**Jyotish**, **Panchangam C++**, or both), [contact the maintainer](https://github.com/ishubhamx).
+
+### Dual Engine Architecture
+
+- **TypeScript Engine (`@ishubhamx/panchangam-js`)** — Isomorphic, zero Node built-ins, single runtime dependency (`astronomy-engine`). Ideal for web apps, Node.js APIs, serverless functions, and React Native.
+- **Native C/C++ Engine (`panchangam-cpp`)** — Built for embedded systems, high-throughput backends, and native mobile bridges with IEEE 754 floating-point parity against the TypeScript engine.
+
+---
+
+## ✨ Features
 
 ### Core Panchangam
-- **Tithi** — Lunar day (1–30) with precise start/end times & transitions
+- **Tithi** — Lunar day (1–30) with exact start/end times and transitions
 - **Nakshatra** — Lunar mansion (0–26) with Pada and transitions
-- **Yoga** — Solar-lunar combination (0–26)
+- **Yoga** — Solar-lunar combination (0–26) with transitions
 - **Karana** — Half-tithi periods with transitions
-- **Vara** — Day of the week
+- **Vara** — Day of the week anchored to local sunrise
+- **Sunrise, Sunset, Moonrise & Moonset** — Location-accurate rise/set timings worldwide
 
-### Muhurta & Timings
-- **Abhijit Muhurta** — Auspicious noon period
+### Muhurta & Daily Timings
+- **Abhijit Muhurta** — Auspicious midday window
 - **Brahma Muhurta** — Pre-dawn spiritual window
-- **Govardhan Muhurta** — Afternoon auspicious time
-- **Choghadiya** — Day & night intervals with Good/Bad ratings
-- **Gowri Panchangam** — Day & night intervals with ratings
-- **Rahu Kalam, Yamaganda Kalam, Gulika Kalam** — Inauspicious periods
-- **Dur Muhurta** — Inauspicious muhurta windows
-- **Amrit Kalam & Varjyam** — Auspicious/inauspicious Nakshatra windows
+- **Choghadiya & Gowri Panchangam** — Day and night intervals with ratings
+- **Hora** — Planetary hours for the day and night
+- **Rahu Kaal, Yamaganda & Gulika Kalam** — Daily inauspicious periods
+- **Dur Muhurta, Amrit Kalam & Varjyam** — Fine-grained timing windows
+- **Muhurta Search** — Candidate date search for Vivah, Griha Pravesh, vehicle/property purchase, child ceremonies, business opening, and travel
 
-### Vedic Astrology
-- **Planetary Positions** — All 9 Grahas with exact Longitude, Rashi, Nakshatra, Pada, and Nakshatra Lord
-- **Vimshottari Dasha** — Mahadasha, Antardasha, full 120-year cycle
-- **Kundli (Birth Chart)** — Bhava calculations and 16 Varga charts (D1–D60) with exact degrees and Nakshatras
-- **Kundli Matching** — Ashtakoota matching (8 Kootas) with Dosha analysis
-- **Tarabalam** — Nakshatra-based daily auspiciousness
-- **Chandrashtama** — Moon in 8th house from birth Rashi
-- **Disha Shoola** — Directional inauspiciousness by Vara
+### Vedic Astrology (Kundli & Matching)
+- **Planetary Positions** — All 9 Grahas with exact longitude, Rashi, Nakshatra, Pada, and lordship
+- **Janam Kundli** — Lagna, **Lahiri ayanamsa**, whole-sign / equal / Placidus houses, Sripathi, special lagnas, Mandi/Gulika, and **16 Varga charts (D1–D60)**
+- **Strength & Points** — Detailed **Shadbala** (with simplified option) and **Ashtakavarga**
+- **24 Dasha Systems** — **Vimshottari Dasha** (5 levels), Yogini, Ashtottari, Kalachakra, Chara (Rao/BPHS), Narayana, 8 conditional dashas, and 10 sign dashas
+- **Kundli Matching (Ashtakoota / Gun Milan / Horoscope Matching)** — All 8 Kootas, Drik default scoring (`scoring: 'project'` option for legacy weights), and **Mangal Dosha**, Nadi Dosha & Bhakoot Dosha analysis
+- **Daily Personalization** — Tarabalam, Chandrashtama, and Disha Shoola
 
-### Calendar & Festivals
-- **Masa, Paksha, Ritu, Ayana, Samvat** — Complete Hindu calendar context
-- **80+ Festivals** — Detected automatically based on Udaya Tithi
-- **Ekadashi Names** — Named Ekadashis for each Masa/Paksha
-- **Sankranti Detection** — Solar ingress dates
-- **Special Yogas** — Amrit Siddhi, Sarvartha Siddhi, Guru Pushya, Ravi Pushya
+### Calendar, Festivals & Eclipses
+- **Masa, Paksha, Ritu, Ayana & Vikram Samvat** — Complete traditional **Hindu Calendar** context (including regional solar months)
+- **Traditions** — Smarta (default), Vaishnava, and ISKCON (GCal rules) Ekadashi with Mahadvadashi & Parana
+- **80+ Festivals** — Auto-detected Diwali, Holi, Navratri, Ekadashi, Janmashtami, Rama Navami, Sankranti, Shraddha/Pitru Paksha, and more
+- **Special Yogas** — Amrit Siddhi, Sarvartha Siddhi, Guru Pushya, and Ravi Pushya
+- **Surya & Chandra Grahan** — Contact times, magnitude, obscuration, **Sutak Kaal**, and **Punya Kala** (visibility-aware and tithi-gated)
 
-### Eclipse & Grahan Detection
-- **Surya Grahan (Solar Eclipse)** — Partial, annular, and total with all four contact times
-- **Chandra Grahan (Lunar Eclipse)** — Penumbral, partial, and total with peak time
-- **Sutak Kaal** — Chandra Grahan: 9 hours (3 praharas); Surya Grahan: 12 hours (4 praharas)
-- **Punya Kala** — 96-minute auspicious window spanning the eclipse
-- **Tithi Gating** — Computed only on Purnima / Amavasya; zero overhead on other dates
+---
 
-### AI Integration
-- **AI Daily Summary** — Insightful, personalized daily overview generated from Panchangam data
-- **Jyotish AI Chatbot** — Interactive Vedic astrology assistant for specific queries
-- **Bring Your Own Key (BYOK)** — Users can provide their own Gemini API key for higher rate limits
-- **Powered by Google Gemini** — Leveraging the latest `gemini-3-flash-preview` model via `@google/genai` SDK
+## 🎯 Accuracy & Validation
 
-### Day Interpretation Rules
-- **Sunrise Anchoring**: All daily attributes (Tithi, Nakshatra, Yoga, Karana, Vara) are calculated at the exact moment of **Sunrise** for the given location.
-- **Instantaneous Values**: Planetary positions and Ascendant (Lagna) are calculated for the exact input time provided.
+- **Cross-checked against Swiss Ephemeris & PyJHora** — Planetary longitudes, sunrise/sunset, Tithi, Nakshatra, Yoga, Karana, and birth charts verified across Indian and global cities
+- **Live Reference Verification** — Spot-checked against Drik Panchang, AstroSage, and Prokerala across major regional cities and 5-year festival calendars
+- **Automated Test Suite** — 51 Jest test suites (`1,515+` tests) covering Panchang, Kundli, Matching, Dashas, Festivals, Eclipses, and timezone edge cases
+- **C++ Parity** — Native engine rebuilt with `-ffp-contract=off` for cross-platform IEEE 754 consistency
+- **Server-TZ Agnostic** — Never reads host/server `TZ` or `Date.prototype.getTimezoneOffset()`; output is identical on every machine
+- **Lightweight & Offline** — Single runtime dependency (`astronomy-engine`), zero API calls, ~5 ms per calculation
 
-## Accuracy & Validation
+---
 
-- **Real-World Data**: Verified against **200 consecutive days** (Sep 2025 – Apr 2026) of Drik Panchang data with **100% accuracy**
-- **Large-Scale Validation**: 98.64% match over 643,797 test cases
-- **Long-Term Stability**: Regression tested for 25+ years into the future
-- **Unit Testing**: 1,926 tests across 20 suites — Tithi, Nakshatra, Muhurta, Festivals, Eclipse, Kundli, and timezone edge cases
-- **Server-TZ Agnostic**: Core library never reads host/server timezone; results identical on any machine
-- **Performance**: ~5 ms per calculation, ~195 ms for a 45-day range
+## 🚀 Quick Start
 
-## Installation
+### Install
 
 ```bash
 npm install @ishubhamx/panchangam-js
 ```
 
-## Quick Start
+Requires **Node.js ≥ 18**, any modern browser, or React Native.
 
-### ESM (TypeScript / Modern JS)
+### Daily Panchang (ESM / TypeScript)
 
 ```typescript
-import { getPanchangam, Observer, tithiNames, nakshatraNames } from '@ishubhamx/panchangam-js';
+import { Observer, getPanchangam, tithiNames, nakshatraNames, yogaNames } from '@ishubhamx/panchangam-js';
 
-const observer = new Observer(12.9716, 77.5946, 920); // Bangalore
-const panchang = getPanchangam(new Date(), observer, {
-    timezoneOffset: 330 // IST = UTC+5:30
-});
+const delhi = new Observer(28.6139, 77.209, 216); // latitude, longitude, elevation (m)
+const timeZone = 'Asia/Kolkata';
 
-console.log(`Tithi: ${tithiNames[panchang.tithi]}`);
-console.log(`Nakshatra: ${nakshatraNames[panchang.nakshatra]}`);
-console.log(`Sunrise: ${panchang.sunrise?.toLocaleTimeString()}`);
-console.log(`Paksha: ${panchang.paksha}`);
-console.log(`Masa: ${panchang.masa.name}`);
-console.log(`Ritu: ${panchang.ritu}`);
+const p = getPanchangam(new Date('2026-03-15T12:00:00+05:30'), delhi, { timeZone });
+
+console.log(`Tithi: ${tithiNames[p.tithi]}`);
+console.log(`Nakshatra: ${nakshatraNames[p.nakshatra]}`);
+console.log(`Yoga: ${yogaNames[p.yoga]}`);
+console.log(`Paksha: ${p.paksha}, Masa: ${p.masa.name}`);
+console.log(`Sunrise: ${p.sunrise?.toLocaleTimeString('en-IN', { timeZone })}`);
 ```
 
 ### CommonJS (Node.js)
 
 ```javascript
-const { getPanchangam, Observer } = require('@ishubhamx/panchangam-js');
+const { Observer, getPanchangam, tithiNames } = require('@ishubhamx/panchangam-js');
 
-const observer = new Observer(19.0760, 72.8777, 10); // Mumbai
-const panchang = getPanchangam(new Date(), observer, { timezoneOffset: 330 });
-console.log(panchang.tithi);
+const mumbai = new Observer(19.076, 72.8777, 10);
+const p = getPanchangam(new Date(), mumbai, { timezoneOffset: 330 });
+
+console.log(tithiNames[p.tithi]);
 ```
 
-### Advanced Example
+### Kundli & Ashtakoota Matching
 
 ```typescript
-import { getPanchangam, Observer, rashiNames, yogaNames } from '@ishubhamx/panchangam-js';
+import { Observer, getKundli, matchKundli } from '@ishubhamx/panchangam-js';
 
-const observer = new Observer(12.9716, 77.5946, 920);
-const p = getPanchangam(new Date(), observer, { timezoneOffset: 330 });
+const groom = getKundli(
+  new Date('1990-05-15T12:00:00+05:30'),
+  new Observer(28.6139, 77.209, 216),
+  { timeZone: 'Asia/Kolkata' }
+);
 
-console.log(`Yoga: ${yogaNames[p.yoga]}`);
-console.log(`Sun Rashi: ${p.planetaryPositions.sun.rashiName}`);
-console.log(`Dasha: ${p.vimshottariDasha.currentMahadasha.planet} (${p.vimshottariDasha.dashaBalance})`);
-console.log(`Brahma Muhurta: ${p.brahmaMuhurta?.start.toLocaleTimeString()} - ${p.brahmaMuhurta?.end.toLocaleTimeString()}`);
+const bride = getKundli(
+  new Date('1992-08-21T12:00:00-04:00'),
+  new Observer(40.7128, -74.006, 10),
+  { timeZone: 'America/New_York' }
+);
 
-// Choghadiya
-p.choghadiya.day.forEach(interval => {
-    console.log(`${interval.name}: ${interval.startTime.toLocaleTimeString()} (${interval.rating})`);
-});
-
-// Festivals
-p.festivals.forEach(f => console.log(`🎉 ${f.name} (${f.category})`));
+// Keep groom first — some Koota scores depend on order
+const match = matchKundli(groom, bride);
+console.log(match.ashtakoot.totalScore, match.ashtakoot.kootas, match.dosha);
 ```
 
-## Timezone Handling
+### Timezone Handling (v4)
 
-**Important**: The core library is **server-timezone-agnostic** — it never reads `process.env.TZ` or `date.getTimezoneOffset()`. Results are identical on a UTC server, an IST server, or any other machine.
+Pass **exactly one** of:
 
-- **With `options`**: `timezoneOffset` is **required** (TypeScript enforces this at compile time).
-- **Without `options`**: the library approximates from observer longitude to the nearest 30-minute slot. Accurate for India/Asia/Africa; use explicit offset for DST regions.
+- `timeZone` *(recommended)* — IANA timezone name such as `'Asia/Kolkata'`, `'Europe/London'`, or `'America/New_York'`; automatically handles Daylight Saving Time.
+- `timezoneOffset` — fixed offset in minutes east of UTC (e.g. `330` for IST, `-300` for EST, `-240` for EDT).
 
-```typescript
-// Use Intl API to resolve offset from IANA timezone name — works in Node & browsers
-function getTimezoneOffset(timeZone: string, date: Date): number {
-    const str = date.toLocaleString('en-US', { timeZone, timeZoneName: 'longOffset' });
-    const match = str.match(/GMT([+-]\d{1,2}):?(\d{2})?/);
-    if (!match) return 0;
-    const sign = match[1].startsWith('+') ? 1 : -1;
-    const hours = parseInt(match[1].replace(/[+-]/, ''), 10);
-    const minutes = match[2] ? parseInt(match[2], 10) : 0;
-    return sign * (hours * 60 + minutes);
-}
+| Location | `timeZone` | Fixed `timezoneOffset` |
+|---|---|---|
+| India | `Asia/Kolkata` | `330` |
+| Nepal | `Asia/Kathmandu` | `345` |
+| Sri Lanka | `Asia/Colombo` | `330` |
+| UK (winter / summer) | `Europe/London` | `0` / `60` |
+| US East (winter / summer) | `America/New_York` | `-300` / `-240` |
+| US West (winter / summer) | `America/Los_Angeles` | `-480` / `-420` |
+| Singapore | `Asia/Singapore` | `480` |
+| Australia (Sydney) | `Australia/Sydney` | `600` / `660` |
 
-const offset = getTimezoneOffset('Asia/Kolkata', new Date()); // 330
-const panchang = getPanchangam(date, observer, { timezoneOffset: offset });
-```
+### React Native / Node.js Notes
 
-If no `options` are passed, the library approximates timezone from longitude (nearest 30-minute slot) — no server timezone involved.
+- **Node.js & Browsers:** Works out of the box with zero native modules.
+- **React Native / Expo:** Pure JavaScript with no native bindings; on older Android Hermes builds without full `Intl` support, pass `timezoneOffset` explicitly.
+- **Locales:** Built-in names for English, Hindi, Tamil, Telugu, Bengali, and Marathi, plus custom locale support.
 
-> ⚠️ **DST note**: Pass the correct *current* offset for regions with Daylight Saving Time (e.g. `-240` for US Eastern Summer, `-300` for winter).
+---
 
-### Common Timezones
+## 📄 Legal Documents & Public Assets
 
-| Location | Timezone | Offset (minutes) |
-|----------|----------|------------------|
-| India | Asia/Kolkata | 330 |
-| Nepal | Asia/Kathmandu | 345 |
-| Sri Lanka | Asia/Colombo | 330 |
-| UK | Europe/London | 0 |
-| US East | America/New_York | −300 |
-| US West | America/Los_Angeles | −480 |
-| Singapore | Asia/Singapore | 480 |
-| Australia | Australia/Sydney | 660 |
+This public repository serves the official legal policies and static assets for **Hindu Calendar 2027 - Panchang** (`com.ishubhamx.hinducalendar`):
 
-## Usage in Applications
+| Document | Markdown | HTML |
+|---|---|---|
+| **Privacy Policy** | [privacy-policy.md](./privacy-policy.md) | [privacy-policy.html](./privacy-policy.html) |
+| **Terms of Service** | [terms-of-service.md](./terms-of-service.md) | [terms-of-service.html](./terms-of-service.html) |
+| **Third-Party Licenses** | [licenses.md](./licenses.md) | [licenses.html](./licenses.html) |
+| **Landing Page** | — | [index.html](./index.html) |
+| **Screenshot Archive** | — | [`images/`](./images/) |
 
-This library is isomorphic — it works in **Node.js**, **Browsers**, and **React Native**.
+---
 
-### 🌐 Web Application
+## ⚖️ License & Disclaimer
 
-Check out the official web app built with React + Vite:
+- **`@ishubhamx/panchangam-js`** is released under the **MIT License** — free for personal and commercial use.
+- **`Jyotish`**, **`panchangam-cpp`**, and the native platform bridges require separate written commercial licenses.
+- **Disclaimer:** All astronomical and astrological calculations are provided **"AS IS"** for informational, cultural, and personal use. Regional traditions, ayanamsa conventions, and local observance rules may vary. See the [Terms of Service](./terms-of-service.md) for full details.
 
-- **Live**: [hindu-panchang-c1a81.web.app](https://hindu-panchang-c1a81.web.app)
-- **Source**: [packages/web](./packages/web)
+---
 
-Features:
-- 📅 Monthly calendar with Tithi, Nakshatra, Paksha, and Moon phases
-- 🌅 Sunrise/Sunset timeline visualization
-- 📊 Panchang timeline chart (Tithi, Nakshatra, Yoga, Karana transitions)
-- 🌓 Moon phase visualization
-- ⏰ Muhurta timelines (Choghadiya, Gowri)
-- 🧭 Disha Shoola compass
-- ⭐ Tarabalam wheel
-- 🌙 Chandrashtama alerts
-- 🎉 Festival detection (80+ festivals)
-- 🌙 Dark/Light theme support
-- 📍 Location selector with timezone
-
-### React / Next.js Example
-
-```tsx
-import { useState, useEffect } from 'react';
-import { getPanchangam, Observer, tithiNames } from '@ishubhamx/panchangam-js';
-
-const PanchangComponent = () => {
-  const [data, setData] = useState(null);
-
-  useEffect(() => {
-    navigator.geolocation.getCurrentPosition((position) => {
-      const { latitude, longitude } = position.coords;
-      const observer = new Observer(latitude, longitude, 0);
-      // No options — timezone approximated from longitude (server-TZ-agnostic)
-      const panchang = getPanchangam(new Date(), observer);
-      setData(panchang);
-    });
-  }, []);
-
-  if (!data) return <div>Loading...</div>;
-
-  return (
-    <div>
-      <h1>Today's Panchang</h1>
-      <p>Tithi: {tithiNames[data.tithi]}</p>
-      <p>Sunrise: {data.sunrise?.toLocaleTimeString()}</p>
-    </div>
-  );
-};
-```
-
-### 📱 React Native / Expo
-
-Pure TypeScript with no native dependencies — works out-of-the-box:
-
-```tsx
-import { View, Text } from 'react-native';
-import { getPanchangam, Observer, tithiNames } from '@ishubhamx/panchangam-js';
-
-export default function App() {
-  const observer = new Observer(19.0760, 72.8777, 10);
-  const p = getPanchangam(new Date(), observer, { timezoneOffset: 330 });
-
-  return (
-    <View style={{ padding: 20 }}>
-      <Text>Tithi: {tithiNames[p.tithi]}</Text>
-      <Text>Paksha: {p.paksha}</Text>
-      <Text>Masa: {p.masa.name}</Text>
-    </View>
-  );
-}
-```
-
-### ⚙️ Node.js API
-
-```typescript
-import express from 'express';
-import { getPanchangam, Observer } from '@ishubhamx/panchangam-js';
-
-const app = express();
-
-app.get('/api/panchang', (req, res) => {
-  const { lat, lng, tz } = req.query;
-  const observer = new Observer(Number(lat), Number(lng), 10);
-  const result = getPanchangam(new Date(), observer, {
-    timezoneOffset: Number(tz) || 330
-  });
-  res.json(result);
-});
-
-app.listen(3000);
-```
-
-## Development
-
-This project uses npm workspaces for monorepo management.
-
-### Prerequisites
-
-- Node.js >= 18.0.0
-- npm >= 8.0.0
-
-### Setup
-
-```bash
-git clone https://github.com/ishubhamx/Hindu-Panchangam.git
-cd Hindu-Panchangam
-npm install
-npm run build
-```
-
-### Environment Setup (Web App)
-
-To enable AI features:
-
-1. Create a `.env` file in `packages/web`
-2. Add your Google Gemini API Key:
-   ```
-   VITE_GEMINI_API_KEY=your_api_key_here
-   ```
-   Get a key from [Google AI Studio](https://aistudio.google.com/).
-
-### Available Scripts
-
-| Command | Description |
-|---------|-------------|
-| `npm run build` | Build all packages |
-| `npm run build:core` | Build core library only |
-| `npm run build:web` | Build web app only |
-| `npm run dev` | Start web development server |
-| `npm run test` | Run core library tests (1,926 tests) |
-| `npm run lint` | Lint all packages |
-| `npm run deploy` | Deploy web app to Firebase |
-| `npm run perf` | Run performance benchmark |
-| `npm run csv:2y` | Generate 2-year Panchangam CSV |
-
-### Running Examples
-
-```bash
-npx ts-node examples/basic.ts
-npx ts-node examples/advanced.ts
-npx ts-node examples/transitions.ts
-```
-
-### Project Structure
-
-```
-Hindu-Panchangam/
-├── package.json              # Root workspace config
-├── tsconfig.json             # Root TypeScript config
-├── packages/
-│   ├── core/                 # @ishubhamx/panchangam-js (published to npm)
-│   │   ├── src/
-│   │   │   ├── core/         # Panchangam, calculations, muhurta, festivals
-│   │   │   ├── kundli/       # Birth chart, houses, varga charts
-│   │   │   ├── matching/     # Ashtakoota matching, kootas
-│   │   │   └── types/        # TypeScript type definitions
-│   │   ├── tests/            # 1,926 unit tests across 20 suites
-│   │   └── package.json
-│   ├── panchangam-cpp/       # High-performance C/C++ native engine
-│   │   ├── src/              # C++ implementations (100% feature parity with TS)
-│   │   ├── tests/            # JSON CLIs and automated tests
-│   │   └── CMakeLists.txt
-│   └── web/                  # React + Vite web application
-│       ├── src/
-│       │   ├── components/   # Calendar, DayDetail, Muhurta, MoonPhase, etc.
-│       │   ├── hooks/        # usePanchangData, useMonthData
-│       │   └── pages/        # MonthView, DayView
-│       └── package.json
-├── Hindu-Panchangam-Legal/    # Git submodule: Public-facing asset repository
-│   ├── images/               # Mobile screenshots & assets
-│   ├── privacy-policy.md     # App Privacy Policy
-│   └── terms-of-service.md   # App Terms of Service
-├── examples/                 # Usage examples
-├── scripts/                  # Validation & utility scripts
-└── doc/                      # Documentation & verification reports
-```
-
-### Public Assets & Legal Repository
-
-Since the primary development repository remains private, all public-facing assets, mobile screenshots, legal notices, Privacy Policies, and Terms of Service are hosted in the public [Hindu-Panchangam-Legal](https://github.com/ishubhamx/Hindu-Panchangam-Legal.git) repository. 
-
-This repository has been added as a Git submodule under `Hindu-Panchangam-Legal/` to allow seamless references to public mobile app assets.
-
-### Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-MIT License. Free for commercial and personal use.
+<div align="center">
+  Built & maintained by <a href="https://github.com/ishubhamx"><strong>ishubhamx</strong></a>
+</div>

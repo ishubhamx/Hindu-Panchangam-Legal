@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ishubhamx.github.io/Hindu-Panchangam-Legal/sitemap.xml
