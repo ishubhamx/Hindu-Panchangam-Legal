@@ -11,7 +11,7 @@ Compute **Panchang 2026 / 2027**, **Muhurat**, **Festivals**, **Janam Kundli (bi
 [![License: MIT](https://img.shields.io/badge/Core%20Library-MIT-yellow.svg)](https://www.npmjs.com/package/@ishubhamx/panchangam-js)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Hindu%20Calendar%202027-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)
 
-[npm Package](https://www.npmjs.com/package/@ishubhamx/panchangam-js) · [Android App](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar) · [Live Web Demo](https://hindu-panchang-c1a81.web.app) · [Privacy Policy](./privacy-policy.md) · [Terms of Service](./terms-of-service.md) · [Third-Party Licenses](./licenses.md)
+[npm Package](https://www.npmjs.com/package/@ishubhamx/panchangam-js) · [Android App](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar) · [Live Web Demo](https://tithiya.in) · [Privacy Policy](./privacy-policy.md) · [Terms of Service](./terms-of-service.md) · [Third-Party Licenses](./licenses.md)
 
 </div>
 
@@ -44,7 +44,7 @@ This repository hosts the public-facing documentation, store assets, and legal p
 | **Jyotish** | English & Hindi natural-language readings for charts, forecasts & matches | Optional paid add-on | Commercial |
 | **Panchangam C++** | High-performance native C/C++ engine & mobile bridges (JNI / FFI) | Optional native library | Commercial |
 | **[Hindu Calendar 2027](https://play.google.com/store/apps/details?id=com.ishubhamx.hinducalendar)** | Offline-first Android application (`com.ishubhamx.hinducalendar`) | Google Play | App Terms |
-| **[Web Demo](https://hindu-panchang-c1a81.web.app)** | Interactive React web application | Live online | — |
+| **[Web Demo](https://tithiya.in)** | Interactive React web application | Live online | — |
 
 > For commercial licensing inquiries (**Jyotish**, **Panchangam C++**, or both), [contact the maintainer](https://github.com/ishubhamx).
 
